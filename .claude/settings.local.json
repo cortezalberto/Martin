@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python:*)",
+      "Bash(mkdir -p data)",
+      "Bash(touch data/.gitkeep)",
+      "Bash(git add .gitignore)",
+      "Bash(git add README.md CLAUDE.md USER_STORIES.md RUBRICA_EVALUACION.md RUBRICA_AUTOMATIZADA.md main.py python_forestacion/ data/.gitkeep .claude/)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
